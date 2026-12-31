@@ -70,7 +70,7 @@ export const translations = {
     locationFromPaiTime: "~5–10 minutes",
     locationNeedDirections: "Need directions?",
     locationNeedDirectionsDesc: "Contact us anytime",
-    locationGetDirections: "Get Directions",
+    locationGetDirections: "Open Google Maps",
 
     // CTA
     ctaTitle: "Book Direct for the Best Price",
@@ -193,7 +193,7 @@ export const translations = {
     locationFromPaiTime: "ประมาณ 5-10 นาที",
     locationNeedDirections: "ต้องการแผนที่?",
     locationNeedDirectionsDesc: "ติดต่อเราได้ตลอดเวลา",
-    locationGetDirections: "ขอแผนที่เดินทาง",
+    locationGetDirections: "เปิด Google Maps",
 
     // CTA
     ctaTitle: "จองตรง ราคาดีที่สุด",
