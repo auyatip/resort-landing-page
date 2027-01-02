@@ -387,7 +387,7 @@ export default function PageContent() {
                 </ul>
 
                 <a
-                  href={whatsappLink}
+                  href="https://maps.app.goo.gl/jeCzEXYbfpHS18NGA?g_st=ipc"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="cta-primary mt-6 inline-block"
